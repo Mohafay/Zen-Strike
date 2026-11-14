@@ -1,0 +1,9 @@
+node_modules
+.next
+next-env.d.ts
+*.tsbuildinfo
+.env
+.env.local
+# Local data: database, browser sessions, debug snapshots. Never commit these.
+data/
+.browser-profiles/
