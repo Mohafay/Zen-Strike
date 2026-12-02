@@ -1,0 +1,491 @@
+{
+  "grade_label": "4th Grade",
+  "subject": "Math",
+  "topic": "Fractions & Decimals",
+  "test_url": "https://www.learnkidz.com/public-test/questionnaires/3c667e85-2828-4bbb-8f34-b747a2ca85af",
+  "short": {
+    "question_text": "Which is greater?",
+    "question_visual": "0.9 or 0.89",
+    "options": {
+      "A": "0.9",
+      "B": "0.89",
+      "C": "They are equal"
+    },
+    "correct_option": "A",
+    "timer_seconds": 5,
+    "hook_text": "Can your 4th grader solve this in 5 seconds?",
+    "vo_hook": "Can your fourth grader solve this in five seconds?",
+    "vo_question": "Which is greater: zero point nine, or zero point eight nine?",
+    "vo_reveal": "It's A, zero point nine!",
+    "explanation_1": "Most kids pick 0.89, because 89 looks bigger",
+    "vo_explanation_1": "Lots of kids pick zero point eight nine, because eighty-nine looks bigger.",
+    "explanation_2": "0.9 = 0.90 → 90 hundredths > 89 hundredths",
+    "vo_explanation_2": "But zero point nine is ninety hundredths, and ninety beats eighty-nine.",
+    "comment_hint": "Comment A, B or C",
+    "cta_headline": "Where does your child really stand?",
+    "cta_button": "Free 4th grade fractions & decimals test",
+    "cta_url_text": "learnkidz.com",
+    "vo_cta": "Want to know where your child really stands? Take the free fourth grade fractions and decimals test at LearnKidz dot com.",
+    "voice_speed": 1.1
+  },
+  "long": {
+    "intro_title": "4TH GRADE MATH QUIZ",
+    "intro_subtitle": "Fractions & Decimals",
+    "intro_pill": "20 questions · gets harder as you go",
+    "intro_cta_text": "Grown-ups: free test at learnkidz.com",
+    "vo_intro": "Welcome to the LearnKidz fourth grade math quiz! Twenty questions on fractions and decimals. They start easy and get harder. Grab a pencil and keep score! Grown-ups: the full free test, with a score report, is on LearnKidz dot com.",
+    "level_cards": {
+      "1": {
+        "title": "LEVEL 1",
+        "subtitle": "Warm-up",
+        "vo": "Level 1! Warm-up."
+      },
+      "2": {
+        "title": "LEVEL 2",
+        "subtitle": "Hundredths",
+        "vo": "Level 2! Hundredths."
+      },
+      "3": {
+        "title": "LEVEL 3",
+        "subtitle": "Compare & order",
+        "vo": "Level 3! Compare and order."
+      },
+      "4": {
+        "title": "LEVEL 4",
+        "subtitle": "Challenge",
+        "vo": "Level 4! Challenge."
+      }
+    },
+    "mid_cta": {
+      "line1": "Halfway there!",
+      "line2": "Grown-ups: free 4th grade test at learnkidz.com",
+      "vo": "Halfway there! How many did you get right so far? Grown-ups: want to see exactly where your child stands? The free fourth grade test is on LearnKidz dot com.",
+      "insert_after_question": 12
+    },
+    "outro": {
+      "headline": "How many did you get?",
+      "tiers": [
+        [
+          "18-20",
+          "Decimal Hero",
+          3
+        ],
+        [
+          "14-17",
+          "Great work",
+          2
+        ],
+        [
+          "0-13",
+          "Keep practicing",
+          1
+        ]
+      ],
+      "cta": "Free 30-question test: learnkidz.com",
+      "vo": "That's all twenty! Eighteen or more: you're a decimal hero. Fourteen to seventeen: great work. Under fourteen: keep practicing, you'll get there. Grown-ups: take the full thirty-question test for free on LearnKidz dot com, and see where your child stands."
+    },
+    "voice_speed": 1.0,
+    "questions": [
+      {
+        "number": 1,
+        "source_test_question": 20,
+        "level": 1,
+        "level_name": "Warm-up",
+        "topic_tag": "Adding tenths",
+        "question_text": "0.2 + 0.3 = ?",
+        "options": {
+          "A": "0.5",
+          "B": "0.05",
+          "C": "0.23",
+          "D": "5.0"
+        },
+        "correct_option": "A",
+        "timer_seconds": 7,
+        "vo_question": "What is zero point two plus zero point three?",
+        "vo_reveal": "It's A, zero point five!",
+        "explanation_text": "2 tenths + 3 tenths = 5 tenths = 0.5",
+        "vo_explanation": "Two tenths plus three tenths is five tenths. That's zero point five."
+      },
+      {
+        "number": 2,
+        "source_test_question": 21,
+        "level": 1,
+        "level_name": "Warm-up",
+        "topic_tag": "Tenths",
+        "question_text": "Which decimal is three tenths?",
+        "options": {
+          "A": "0.03",
+          "B": "3.0",
+          "C": "0.3",
+          "D": "0.13"
+        },
+        "correct_option": "C",
+        "timer_seconds": 7,
+        "vo_question": "Which decimal is three tenths?",
+        "vo_reveal": "It's C, zero point three!",
+        "explanation_text": "Tenths = 1st place after the point → 0.3",
+        "vo_explanation": "Tenths is the first place after the decimal point. So three tenths is zero point three."
+      },
+      {
+        "number": 3,
+        "source_test_question": 3,
+        "level": 1,
+        "level_name": "Warm-up",
+        "topic_tag": "Adding tenths",
+        "question_text": "0.6 + 0.2 = ?",
+        "options": {
+          "A": "0.8",
+          "B": "0.08",
+          "C": "0.4",
+          "D": "8.0"
+        },
+        "correct_option": "A",
+        "timer_seconds": 7,
+        "vo_question": "What is zero point six plus zero point two?",
+        "vo_reveal": "It's A, zero point eight!",
+        "explanation_text": "6 tenths + 2 tenths = 8 tenths = 0.8",
+        "vo_explanation": "Six tenths plus two tenths is eight tenths. Zero point eight."
+      },
+      {
+        "number": 4,
+        "source_test_question": 22,
+        "level": 1,
+        "level_name": "Warm-up",
+        "topic_tag": "Fractions as decimals",
+        "question_text": "Which decimal equals 1/2?",
+        "options": {
+          "A": "0.5",
+          "B": "0.05",
+          "C": "1.2",
+          "D": "0.15"
+        },
+        "correct_option": "A",
+        "timer_seconds": 7,
+        "vo_question": "Which decimal equals one half?",
+        "vo_reveal": "It's A, zero point five!",
+        "explanation_text": "1/2 = 5/10 = 0.5",
+        "vo_explanation": "One half is the same as five tenths. So it's zero point five."
+      },
+      {
+        "number": 5,
+        "source_test_question": 24,
+        "level": 1,
+        "level_name": "Warm-up",
+        "topic_tag": "Place value",
+        "question_text": "4.5 is 4 plus which decimal?",
+        "options": {
+          "A": "4",
+          "B": "5",
+          "C": "45",
+          "D": "0.5"
+        },
+        "correct_option": "D",
+        "timer_seconds": 7,
+        "vo_question": "Four point five is four plus which decimal?",
+        "vo_reveal": "It's D, zero point five!",
+        "explanation_text": "4.5 = 4 + 0.5",
+        "vo_explanation": "Four point five is four wholes and five tenths. The part after the four is zero point five."
+      },
+      {
+        "number": 6,
+        "source_test_question": 10,
+        "level": 2,
+        "level_name": "Hundredths",
+        "topic_tag": "Hundredths",
+        "question_text": "Which decimal equals 7/100?",
+        "options": {
+          "A": "0.7",
+          "B": "0.07",
+          "C": "7.0",
+          "D": "0.007"
+        },
+        "correct_option": "B",
+        "timer_seconds": 10,
+        "vo_question": "Which decimal equals seven hundredths?",
+        "vo_reveal": "It's B, zero point zero seven!",
+        "explanation_text": "Hundredths = 2nd place after the point → 0.07",
+        "vo_explanation": "Hundredths is the second place after the point. Seven hundredths is zero point zero seven."
+      },
+      {
+        "number": 7,
+        "source_test_question": 13,
+        "level": 2,
+        "level_name": "Hundredths",
+        "topic_tag": "Hundredths",
+        "question_text": "Which decimal is twelve hundredths?",
+        "options": {
+          "A": "0.012",
+          "B": "0.12",
+          "C": "1.2",
+          "D": "12.0"
+        },
+        "correct_option": "B",
+        "timer_seconds": 10,
+        "vo_question": "Which decimal is twelve hundredths?",
+        "vo_reveal": "It's B, zero point one two!",
+        "explanation_text": "12/100 = 0.12",
+        "vo_explanation": "Twelve hundredths fills the two places after the point. Zero point one two."
+      },
+      {
+        "number": 8,
+        "source_test_question": 11,
+        "level": 2,
+        "level_name": "Hundredths",
+        "topic_tag": "Mixed numbers",
+        "question_text": "Which decimal is two and five tenths?",
+        "options": {
+          "A": "2.05",
+          "B": "2.5",
+          "C": "25.0",
+          "D": "0.25"
+        },
+        "correct_option": "B",
+        "timer_seconds": 10,
+        "vo_question": "Which decimal is two and five tenths?",
+        "vo_reveal": "It's B, two point five!",
+        "explanation_text": "2 wholes + 5 tenths = 2.5",
+        "vo_explanation": "Two wholes, then five tenths. Two point five."
+      },
+      {
+        "number": 9,
+        "source_test_question": 4,
+        "level": 2,
+        "level_name": "Hundredths",
+        "topic_tag": "Tenths to hundredths",
+        "question_text": "6/10 = ?/100",
+        "options": {
+          "A": "60",
+          "B": "6",
+          "C": "600",
+          "D": "16"
+        },
+        "correct_option": "A",
+        "timer_seconds": 10,
+        "vo_question": "Six tenths equals how many hundredths?",
+        "vo_reveal": "It's A, sixty!",
+        "explanation_text": "×10 top and bottom → 60/100",
+        "vo_explanation": "Ten hundredths make one tenth. So six tenths is sixty hundredths."
+      },
+      {
+        "number": 10,
+        "source_test_question": 28,
+        "level": 2,
+        "level_name": "Hundredths",
+        "topic_tag": "Hundredths",
+        "question_text": "10/100 = ?",
+        "options": {
+          "A": "0.01",
+          "B": "1.0",
+          "C": "0.1",
+          "D": "0.11"
+        },
+        "correct_option": "C",
+        "timer_seconds": 10,
+        "vo_question": "Ten hundredths equals which decimal?",
+        "vo_reveal": "It's C, zero point one!",
+        "explanation_text": "10/100 = 1/10 = 0.1",
+        "vo_explanation": "Ten hundredths is the same as one tenth. Zero point one."
+      },
+      {
+        "number": 11,
+        "source_test_question": 23,
+        "level": 2,
+        "level_name": "Hundredths",
+        "topic_tag": "Hundredths",
+        "question_text": "Which decimal equals 45/100?",
+        "options": {
+          "A": "4.5",
+          "B": "0.045",
+          "C": "0.45",
+          "D": "0.405"
+        },
+        "correct_option": "C",
+        "timer_seconds": 10,
+        "vo_question": "Which decimal equals forty-five hundredths?",
+        "vo_reveal": "It's C, zero point four five!",
+        "explanation_text": "45/100 = 0.45",
+        "vo_explanation": "Forty-five hundredths: a four in the tenths place and a five in the hundredths place. Zero point four five."
+      },
+      {
+        "number": 12,
+        "source_test_question": 18,
+        "level": 2,
+        "level_name": "Hundredths",
+        "topic_tag": "Decimals as fractions",
+        "question_text": "Which fraction equals 0.25?",
+        "options": {
+          "A": "1/2",
+          "B": "2/5",
+          "C": "25/10",
+          "D": "1/4"
+        },
+        "correct_option": "D",
+        "timer_seconds": 10,
+        "vo_question": "Which fraction equals zero point two five?",
+        "vo_reveal": "It's D, one fourth!",
+        "explanation_text": "0.25 = 25¢ = 1/4 of a dollar",
+        "vo_explanation": "Think money. Twenty-five cents is a quarter of a dollar. So zero point two five is one fourth."
+      },
+      {
+        "number": 13,
+        "source_test_question": 8,
+        "level": 3,
+        "level_name": "Compare & order",
+        "topic_tag": "Comparing decimals",
+        "question_text": "How do 0.7 and 0.70 compare?",
+        "options": {
+          "A": "They are equal",
+          "B": "0.7 is greater",
+          "C": "0.70 is greater",
+          "D": "Both are less than 0.07"
+        },
+        "correct_option": "A",
+        "timer_seconds": 10,
+        "vo_question": "How do zero point seven and zero point seven zero compare?",
+        "vo_reveal": "It's A, they are equal!",
+        "explanation_text": "0.7 = 7 tenths = 70 hundredths = 0.70",
+        "vo_explanation": "A zero at the end doesn't change the value. Seven tenths is the same as seventy hundredths."
+      },
+      {
+        "number": 14,
+        "source_test_question": 5,
+        "level": 3,
+        "level_name": "Compare & order",
+        "topic_tag": "Comparing decimals",
+        "question_text": "Which is greater: 0.9 or 0.89?",
+        "options": {
+          "A": "0.9",
+          "B": "0.89",
+          "C": "They are equal",
+          "D": "0.09"
+        },
+        "correct_option": "A",
+        "timer_seconds": 10,
+        "vo_question": "Which is greater: zero point nine, or zero point eight nine?",
+        "vo_reveal": "It's A, zero point nine!",
+        "explanation_text": "0.9 = 0.90 → 90 hundredths > 89 hundredths",
+        "vo_explanation": "Write zero point nine as zero point nine zero. Ninety hundredths is more than eighty-nine hundredths."
+      },
+      {
+        "number": 15,
+        "source_test_question": 29,
+        "level": 3,
+        "level_name": "Compare & order",
+        "topic_tag": "Comparing decimals",
+        "question_text": "Which decimal is between 0.4 and 0.5?",
+        "options": {
+          "A": "0.54",
+          "B": "0.45",
+          "C": "0.04",
+          "D": "0.6"
+        },
+        "correct_option": "B",
+        "timer_seconds": 10,
+        "vo_question": "Which decimal is between zero point four and zero point five?",
+        "vo_reveal": "It's B, zero point four five!",
+        "explanation_text": "0.40 < 0.45 < 0.50",
+        "vo_explanation": "Think forty hundredths and fifty hundredths. Forty-five hundredths sits right in between."
+      },
+      {
+        "number": 16,
+        "source_test_question": 17,
+        "level": 3,
+        "level_name": "Compare & order",
+        "topic_tag": "Ordering decimals",
+        "question_text": "Which is the greatest: 0.5, 0.45, 0.55 or 0.05?",
+        "options": {
+          "A": "0.5",
+          "B": "0.55",
+          "C": "0.45",
+          "D": "0.05"
+        },
+        "correct_option": "B",
+        "timer_seconds": 10,
+        "vo_question": "Which decimal is the greatest?",
+        "vo_reveal": "It's B, zero point five five!",
+        "explanation_text": "0.50 · 0.45 · 0.55 · 0.05 → 0.55",
+        "vo_explanation": "Give them all two places: fifty, forty-five, fifty-five and five hundredths. Fifty-five is the biggest."
+      },
+      {
+        "number": 17,
+        "source_test_question": 19,
+        "level": 3,
+        "level_name": "Compare & order",
+        "topic_tag": "Ordering decimals",
+        "question_text": "Which is the smallest: 0.3, 0.33, 0.03 or 0.31?",
+        "options": {
+          "A": "0.3",
+          "B": "0.31",
+          "C": "0.03",
+          "D": "0.33"
+        },
+        "correct_option": "C",
+        "timer_seconds": 10,
+        "vo_question": "Which decimal is the smallest?",
+        "vo_reveal": "It's C, zero point zero three!",
+        "explanation_text": "0.30 · 0.33 · 0.03 · 0.31 → 0.03",
+        "vo_explanation": "With two places each: thirty, thirty-three, three and thirty-one hundredths. Three hundredths is the smallest."
+      },
+      {
+        "number": 18,
+        "source_test_question": 25,
+        "level": 4,
+        "level_name": "Challenge",
+        "topic_tag": "Subtracting decimals",
+        "question_text": "0.75 − 0.25 = ?",
+        "options": {
+          "A": "0.55",
+          "B": "0.50",
+          "C": "0.25",
+          "D": "1.00"
+        },
+        "correct_option": "B",
+        "timer_seconds": 10,
+        "vo_question": "What is zero point seven five minus zero point two five?",
+        "vo_reveal": "It's B, zero point five zero!",
+        "explanation_text": "75¢ − 25¢ = 50¢ → 0.50",
+        "vo_explanation": "Think money again. Seventy-five cents minus twenty-five cents is fifty cents. Zero point five zero."
+      },
+      {
+        "number": 19,
+        "source_test_question": 26,
+        "level": 4,
+        "level_name": "Challenge",
+        "topic_tag": "Decimals as fractions",
+        "question_text": "Which fraction equals 0.8?",
+        "options": {
+          "A": "1/8",
+          "B": "8/100",
+          "C": "4/5",
+          "D": "8/5"
+        },
+        "correct_option": "C",
+        "timer_seconds": 10,
+        "vo_question": "Which fraction equals zero point eight?",
+        "vo_reveal": "It's C, four fifths!",
+        "explanation_text": "0.8 = 8/10 = 4/5",
+        "vo_explanation": "Zero point eight is eight tenths. Divide the top and bottom by two, and you get four fifths."
+      },
+      {
+        "number": 20,
+        "source_test_question": 9,
+        "level": 4,
+        "level_name": "Challenge",
+        "topic_tag": "Adding tenths + hundredths",
+        "question_text": "5/100 + 3/10 = ?",
+        "options": {
+          "A": "0.8",
+          "B": "0.53",
+          "C": "0.035",
+          "D": "0.35"
+        },
+        "correct_option": "D",
+        "timer_seconds": 10,
+        "vo_question": "What is five hundredths plus three tenths?",
+        "vo_reveal": "It's D, zero point three five!",
+        "explanation_text": "3/10 = 30/100 → 30/100 + 5/100 = 35/100 = 0.35",
+        "vo_explanation": "Turn three tenths into thirty hundredths. Thirty plus five is thirty-five hundredths. Zero point three five. If you picked zero point eight, you added five and three without lining up the places."
+      }
+    ]
+  }
+}
