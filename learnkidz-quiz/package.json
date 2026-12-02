@@ -7,8 +7,8 @@
     "audio": "node scripts/generate-audio.mjs",
     "timeline": "tsx scripts/preview-frames.ts",
     "previews": "tsx scripts/render-previews.ts",
-    "render:short": "remotion render Short output/short.mp4 --codec=h264 --crf=20 --audio-bitrate=192k",
-    "render:long": "remotion render Long output/long.mp4 --codec=h264 --crf=23 --audio-bitrate=160k",
+    "render:short": "remotion render Short output/short.mp4 --codec=h264 --crf=20 && node scripts/normalize-audio.mjs output/short.mp4",
+    "render:long": "remotion render Long output/long.mp4 --codec=h264 --crf=23 && node scripts/normalize-audio.mjs output/long.mp4",
     "typecheck": "tsc -p ."
   },
   "dependencies": {
