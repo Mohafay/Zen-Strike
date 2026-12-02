@@ -5,13 +5,16 @@
   "scripts": {
     "studio": "remotion studio",
     "audio": "node scripts/generate-audio.mjs",
-    "timings": "node scripts/build-timings.mjs",
-    "render:short": "remotion render Short output/short.mp4 --codec=h264 --crf=20",
-    "render:long": "remotion render Long output/long.mp4 --codec=h264 --crf=22"
+    "timeline": "tsx scripts/preview-frames.ts",
+    "previews": "tsx scripts/render-previews.ts",
+    "render:short": "remotion render Short output/short.mp4 --codec=h264 --crf=20 --audio-bitrate=192k",
+    "render:long": "remotion render Long output/long.mp4 --codec=h264 --crf=23 --audio-bitrate=160k",
+    "typecheck": "tsc -p ."
   },
   "dependencies": {
     "@remotion/cli": "^4.0.548",
     "@remotion/google-fonts": "^4.0.548",
+    "@remotion/layout-utils": "^4.0.548",
     "@remotion/media-utils": "^4.0.548",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
@@ -19,6 +22,7 @@
   },
   "devDependencies": {
     "@types/react": "^19.3.3",
+    "tsx": "^4.23.15",
     "typescript": "^7.0.2"
   }
 }
